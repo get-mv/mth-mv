@@ -464,7 +464,7 @@
       if(equipment.priceStatus === 'pending') return `<div class="sale-price-status pending">${equipment.priceNote}</div>`;
       return `<div class="sale-price-status contact">Contact for pricing</div><span class="sale-price-note">Available sizes and quantities vary.</span>`;
     }
-    const soldEquipmentIds = new Set(['t-king-mixer','cat-980H-wheel-loader','cat-216B-skid-steer-loader','jcb3-cx']);
+    const soldEquipmentIds = new Set(['t-king-mixer','cat-312C-excavator','cat-980H-wheel-loader','cat-216B-skid-steer-loader','jcb3-cx']);
     function renderEquipmentCard(equipment,index){
       const isSold = soldEquipmentIds.has(equipment.id);
       const image = equipment.image ? `<img src="${equipment.image}" alt="${equipment.imageAlt}">` : `<span class="sale-placeholder">Photo Coming Soon</span>`;
